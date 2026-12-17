@@ -1,6 +1,6 @@
 ## Hi, I'm Ivo 👋
 
-🛒 Amazon by day, side quests by night | 🤖 Agentic engineering with Claude Code | 🎬 Building [Frametage](https://frametage.com)
+🤖 Agentic engineering with Claude Code | 🎬 Building [Frametage](https://frametage.com)
 
 `Python` `Dart` `Flutter` `FFmpeg` `NVENC` `PyTorch` `Claude Code` `Cloudflare Workers` `Postgres`
 
